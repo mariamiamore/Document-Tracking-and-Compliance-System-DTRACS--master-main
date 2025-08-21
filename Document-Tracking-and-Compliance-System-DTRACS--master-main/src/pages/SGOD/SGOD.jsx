@@ -4,12 +4,12 @@ import SectionCard from "../../components/SectionCard/SectionCard";
 //import NoImage from "../../assets/images/no-image.png"; // Placeholder image
 import Image1 from "../../assets/images/SMME.png";
 import Image2 from "../../assets/images/Planning-and-Research.png";
-import Image3 from "../../assets/images/Human-Resource-Development-Section.png";
+import Image3 from "../../assets/images/Human-Resources-Development-Section.png";
 import Image4 from "../../assets/images/School-Health-Section.png";
 import Image5 from "../../assets/images/Education-Facilities-Section.png";
 import Image6 from "../../assets/images/SMNS.png";
 import Image7 from "../../assets/images/DRRMU.png";
-import Image8 from "../../assets/images/Youth-Formation-Section.png";
+import Image8 from "../../assets/images/YFS.png";
 
 
 import { useOutletContext, useNavigate } from "react-router-dom"; // 👈 get context from Home
